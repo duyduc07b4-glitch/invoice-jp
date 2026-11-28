@@ -1,0 +1,4 @@
+seller_name,seller_registration_number,seller_address,seller_tel,buyer_name,date,number,withholding_tax,description,quantity,unit_price,tax_rate
+株式会社サンプル製作所,T1234567890123,東京都千代田区千代田1-1-1,098-000-0000,田中商店,2026-11-28,INV-2026-001,,コンサルティング料,1,100000,10
+,,,,,,,,食品詰め合わせ,2,5000,8
+,,,,,,,,事務用品,3,980,10
